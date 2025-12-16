@@ -1,0 +1,253 @@
+body {
+    margin: 0;
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(to right, #f4f8f6, #e8f5f0);
+    color: #333;
+}
+
+.navbar {
+    background-color: #2f6f62;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.navbar h1 {
+    color: white;
+    margin: 0;
+}
+
+.navbar nav a {
+    color: white;
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight: 500;
+}
+
+.navbar nav a:hover {
+    text-decoration: underline;
+}
+
+.content {
+    padding: 50px;
+}
+
+.hero {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 18px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+    max-width: 800px;
+    margin: auto;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    background-color: #2f6f62;
+    color: white;
+}
+h2 {
+    color: #2f6f62;
+    margin-bottom: 20px;
+}
+
+h3 {
+    color: #4a8f7a;
+    margin-top: 25px;
+}
+
+p {
+    line-height: 1.7;
+}
+.card h3 {
+    border-left: 4px solid #2f6f62;
+    padding-left: 10px;
+}
+.placeholder {
+    background: #eef6f3;
+    border: 2px dashed #2f6f62;
+    padding: 20px;
+    margin: 20px 0;
+    text-align: center;
+    color: #2f6f62;
+    font-style: italic;
+    border-radius: 12px;
+}
+ul {
+    margin-left: 20px;
+    line-height: 1.8;
+}
+
+ul li::marker {
+    color: #2f6f62;
+}
+/* Animation au scroll */
+.reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: all 0.8s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Effet carte premium */
+.card {
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+html {
+    scroll-behavior: smooth;
+}
+.btn-download {
+    display: inline-block;
+    padding: 14px 25px;
+    background-color: #2f6f62;
+    color: white;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+.btn-download:hover {
+    background-color: #24564c;
+    transform: scale(1.05);
+}
+.references {
+    line-height: 1.8;
+    padding-left: 20px;
+}
+
+.references li {
+    margin-bottom: 10px;
+}
+.hero {
+    position: relative;
+    height: 70vh;
+    overflow: hidden;
+}
+
+.hero img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* HERO AVEC IMAGE EN ARRIÈRE-PLAN */
+.hero-bg {
+    height: 75vh;
+    background-image: url("../images/hero/celtis_bg.jpg");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* Voile sombre pour lisibilité */
+.hero-overlay {
+    background: rgba(0, 0, 0, 0.45);
+    padding: 40px 60px;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+}
+
+/* SECTION HERO AVEC IMAGE */
+.hero-bg {
+    height: 75vh;
+    background-image: url("../images/hero/celtis_bg.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* VOILE POUR LA LISIBILITÉ */
+.hero-overlay {
+    background: rgba(0, 0, 0, 0.45);
+    padding: 40px 60px;
+    border-radius: 20px;
+    text-align: center;
+    color: white;
+    z-index: 2;
+}
+
+.hero-overlay h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+}
+
+.hero-overlay p {
+    font-size: 1.2rem;
+}
+
+/* 🎥 ANIMATION ZOOM LENT (PRO) */
+.zoom-bg {
+    animation: zoomEffect 20s ease-in-out infinite;
+}
+
+@keyframes zoomEffect {
+    0% {
+        background-size: 100%;
+    }
+    50% {
+        background-size: 110%;
+    }
+    100% {
+        background-size: 100%;
+    }
+}
+/* VERSION MOBILE */
+@media (max-width: 768px) {
+    .hero-bg {
+        height: 60vh;
+        background-size: cover;
+        background-attachment: scroll;
+    }
+
+    .parallax-bg {
+        animation: none;
+    }
+
+    .hero-overlay {
+        padding: 25px;
+    }
+
+    .hero-overlay h1 {
+        font-size: 2rem;
+    }
+
+    .hero-overlay p {
+        font-size: 1rem;
+    }
+}
+
+
+
+
+
+
+
+
+
+
+

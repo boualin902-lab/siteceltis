@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Celtis australis L.</title>
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+
+    <!-- JS -->
+    <script src="{{ url_for('static', filename='js/animation.js') }}" defer></script>
+</head>
+<body>
+
+<header class="navbar">
+    <h1>Celtis australis L.</h1>
+    <nav>
+        <a href="/">Accueil</a>
+        <a href="/presentation">Présentation</a>
+        <a href="/bibliographie">Bibliographie</a>
+        <a href="/methodes">Méthodes</a>
+        <a href="/resultats">Résultats</a>
+        <a href="/conclusion">Conclusion</a>
+        <a href="/apropos">À propos</a>
+        <a href="/references">Références</a>
+
+
+    </nav>
+</header>
+
+<section class="content">
+    {% block content %}{% endblock %}
+</section>
+
+<footer>
+    <p>Projet de Fin d’Études – © 2025</p>
+</footer>
+
+</body>
+</html>

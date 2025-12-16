@@ -1,0 +1,49 @@
+{% extends "base.html" %}
+
+{% block content %}
+
+<section class="card reveal">
+    <h2>Présentation générale</h2>
+    <p>
+        <em>Celtis australis L.</em> est une espèce végétale utilisée
+        traditionnellement pour le traitement de divers troubles. Ses
+        feuilles et ses fruits sont réputés pour leur richesse en
+        composés phénoliques, flavonoïdes et autres métabolites
+        secondaires.
+    </p>
+</section>
+
+<section class="card reveal grid-2">
+    <div>
+        <h3>Intérêt scientifique</h3>
+        <p>
+            L’étude des plantes médicinales permet d’identifier de
+            nouvelles sources naturelles d’antioxydants et d’agents
+            antimicrobiens. L’exploration de <em>Celtis australis L.</em>
+            s’inscrit dans cette démarche de recherche.
+        </p>
+    </div>
+
+    <div>
+        <!-- IMAGE : feuilles de Celtis -->
+        <img src="{{ url_for('static', filename='images/presentation/feuilles_celtis.png') }}"
+             alt="Feuilles de Celtis australis"
+             class="illustration-img">
+
+        <p class="figure-caption">
+            Figure 1 : Feuilles de <em>Celtis australis L.</em>.
+        </p>
+    </div>
+</section>
+
+<section class="card reveal">
+    <h3>Objectifs de l’étude</h3>
+    <ul>
+        <li>Réaliser une étude phytochimique des extraits végétaux.</li>
+        <li>Évaluer l’activité antioxydante des extraits.</li>
+        <li>Tester l’activité antibactérienne.</li>
+        <li>Comparer les résultats obtenus avec les données de la littérature.</li>
+    </ul>
+</section>
+
+{% endblock %}
