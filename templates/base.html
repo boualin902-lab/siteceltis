@@ -15,16 +15,15 @@
 <header class="navbar">
     <h1>Celtis australis L.</h1>
     <nav>
-        <a href="/">Accueil</a>
-        <a href="/presentation">Présentation</a>
-        <a href="/bibliographie">Bibliographie</a>
-        <a href="/methodes">Méthodes</a>
-        <a href="/resultats">Résultats</a>
-        <a href="/conclusion">Conclusion</a>
-        <a href="/apropos">À propos</a>
-        <a href="/references">Références</a>
-
-
+        <!-- Liens corrigés pour Flask -->
+        <a href="{{ url_for('index') }}">Accueil</a>
+        <a href="{{ url_for('presentation') }}">Présentation</a>
+        <a href="{{ url_for('bibliographie') }}">Bibliographie</a>
+        <a href="{{ url_for('methodes') }}">Méthodes</a>
+        <a href="{{ url_for('resultats') }}">Résultats</a>
+        <a href="{{ url_for('conclusion') }}">Conclusion</a>
+        <a href="{{ url_for('apropos') }}">À propos</a>
+        <a href="{{ url_for('references') }}">Références</a>
     </nav>
 </header>
 

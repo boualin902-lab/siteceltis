@@ -1,5 +1,4 @@
 from flask import Flask, render_template
-import os
 
 app = Flask(__name__)
 
@@ -23,16 +22,18 @@ def references():
 def presentation():
     return render_template("presentation.html")
 
-
 @app.route("/bibliographie")
 def bibliographie():
     return render_template("bibliographie.html")
-
 
 @app.route("/methodes")
 def methodes():
     return render_template("methodes.html")
 
+@app.route("/resultats")
+@app.route("/resultat")
+def resultats():
+    return render_template("resultats.html")
+
 if __name__ == "__main__":
-    port = int(os.environ.get("PORT", 5000))
-    app.run(host="0.0.0.0", port=port, debug=True)
+    app.run(debug=True)
