@@ -240,8 +240,255 @@ html {
         font-size: 1rem;
     }
 }
+.apropos {
+    line-height: 1.8;
+    font-size: 1.05rem;
+}
 
+.apropos hr {
+    margin: 20px 0;
+    border: none;
+    border-top: 1px solid #ddd;
+}
 
+.apropos-image {
+    text-align: center;
+    margin-top: 25px;
+}
+
+.apropos-image img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.15);
+}
+
+.image-caption {
+    font-size: 0.9rem;
+    color: #555;
+    margin-top: 8px;
+}
+.timeline .intro {
+    margin-bottom: 25px;
+    font-style: italic;
+    color: #555;
+}
+
+.timeline-list {
+    list-style: none;
+    padding: 0;
+}
+
+.timeline-list li {
+    position: relative;
+    padding: 20px 20px 20px 30px;
+    margin-bottom: 20px;
+    border-left: 3px solid #2a6ebb;
+    background: #f9fbff;
+    border-radius: 6px;
+}
+
+.timeline-list .date {
+    font-weight: bold;
+    color: #2a6ebb;
+    font-size: 0.95rem;
+}
+
+.timeline-list h4 {
+    margin: 8px 0;
+    color: #222;
+}
+body {
+    font-family: "Georgia", "Times New Roman", serif;
+    background-color: #f5f7fa;
+    color: #222;
+}
+h1, h2, h3 {
+    color: #1f3c88;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+}
+em {
+    font-style: italic;
+    color: #1f3c88;
+}
+.figure-scientifique {
+    text-align: center;
+    margin: 30px auto;
+}
+
+.figure-scientifique img {
+    max-width: 100%;
+    border: 1px solid #ccc;
+    padding: 6px;
+    background: #fff;
+}
+
+.figure-scientifique figcaption {
+    font-size: 0.9rem;
+    color: #444;
+    margin-top: 8px;
+    font-style: italic;
+}
+.section {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 28px rgba(0,0,0,0.12);
+}
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+.section {
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+}
+
+.image-box {
+    text-align: center;
+    margin: 25px 0;
+}
+
+.image-box img {
+    max-width: 90%;
+    border-radius: 10px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+}
+
+.caption {
+    font-size: 0.9rem;
+    color: #555;
+    margin-top: 8px;
+}
+.reveal {
+    opacity: 0;
+    transform: translateY(30px);
+    transition: all 0.6s ease;
+}
+
+.reveal.active {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+.timeline .intro {
+    margin-bottom: 25px;
+    font-style: italic;
+    color: #555;
+}
+
+.timeline-list {
+    list-style: none;
+    padding: 0;
+}
+
+.timeline-list li {
+    position: relative;
+    padding: 20px 20px 20px 30px;
+    margin-bottom: 20px;
+    border-left: 3px solid #2a6ebb;
+    background: #f9fbff;
+    border-radius: 6px;
+}
+
+.timeline-list .date {
+    font-weight: bold;
+    color: #2a6ebb;
+    font-size: 0.95rem;
+}
+
+.timeline-list h4 {
+    margin: 8px 0;
+    color: #222;
+}
+
+:root {
+    --primary: #2f6f62;
+    --secondary: #4a8f7a;
+}
+
+/* ===== TIMELINE ===== */
+
+.timeline {
+    position: relative;
+    margin: 40px auto;
+    padding-left: 30px;
+    max-width: 900px;
+}
+
+.timeline::before {
+    content: "";
+    position: absolute;
+    left: 10px;
+    top: 0;
+    width: 4px;
+    height: 100%;
+    background: linear-gradient(
+        to bottom,
+        var(--primary),
+        var(--secondary)
+    );
+    border-radius: 5px;
+}
+
+.timeline-item {
+    position: relative;
+    margin-bottom: 40px;
+}
+
+.timeline-dot {
+    position: absolute;
+    left: 1px;
+    width: 22px;
+    height: 22px;
+    background: var(--primary);
+    border-radius: 50%;
+    border: 4px solid white;
+    box-shadow: 0 0 0 3px var(--secondary);
+}
+
+.timeline-content {
+    margin-left: 50px;
+    background: white;
+    padding: 18px 22px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+}
+
+.timeline-content h3 {
+    color: var(--primary);
+    margin-bottom: 8px;
+}
 
 
 

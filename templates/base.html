@@ -15,15 +15,16 @@
 <header class="navbar">
     <h1>Celtis australis L.</h1>
     <nav>
-        <!-- Liens corrigés pour Flask -->
         <a href="{{ url_for('index') }}">Accueil</a>
-        <a href="{{ url_for('presentation') }}">Présentation</a>
-        <a href="{{ url_for('bibliographie') }}">Bibliographie</a>
-        <a href="{{ url_for('methodes') }}">Méthodes</a>
-        <a href="{{ url_for('resultats') }}">Résultats</a>
-        <a href="{{ url_for('conclusion') }}">Conclusion</a>
-        <a href="{{ url_for('apropos') }}">À propos</a>
-        <a href="{{ url_for('references') }}">Références</a>
+<a href="{{ url_for('presentation') }}">Présentation</a>
+<a href="{{ url_for('bibliographie') }}">Bibliographie</a>
+<a href="{{ url_for('methodes') }}">Méthodes</a>
+<a href="{{ url_for('resultats') }}">Résultats</a>
+<a href="{{ url_for('conclusion') }}">Conclusion</a>
+<a href="{{ url_for('apropos') }}">À propos</a>
+<a href="{{ url_for('references') }}">Références</a>
+
+
     </nav>
 </header>
 
@@ -37,3 +38,4 @@
 
 </body>
 </html>
+<script src="{{ url_for('static', filename='js/animation.js') }}"></script>

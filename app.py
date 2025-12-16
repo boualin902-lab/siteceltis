@@ -35,5 +35,7 @@ def methodes():
 def resultats():
     return render_template("resultats.html")
 
+
+
 if __name__ == "__main__":
     app.run(debug=True)

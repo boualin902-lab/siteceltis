@@ -1,37 +1,57 @@
+<h1>TEST APROPOS</h1>
+
 {% extends "base.html" %}
 
 {% block content %}
-<div class="card reveal">
-    <h2>À propos</h2>
+<div class="card reveal apropos">
+
+    <h2>À propos du projet</h2>
 
     <p>
-        Ce site web a été réalisé dans le cadre d’un
-        <strong>Projet de Fin d’Études</strong>.
+        Ce site web a été conçu dans le cadre d’un
+        <strong>Projet de Fin d’Études (PFE)</strong>, réalisé au sein du
+        <strong>Mastère de recherche en Biologie Moléculaire et Cellulaire et Biotechnologies (BMC-Biotech)</strong>,
+        parcours <em>Régulations fonctionnelles et moléculaires animales</em>.
+    </p>
+
+    <hr>
+
+    <p>
+        <strong>Étudiante :</strong> Nesrine Bouali<br>
+        <strong>Établissement :</strong> Faculté des Sciences de Bizerte<br>
+        <strong>Année universitaire :</strong> 2024 – 2025
     </p>
 
     <p>
-        <strong>Étudiante :</strong> Bouali Nesrine<br>
-        <strong>Spécialité :</strong> Mastère de recherche
+        <strong>Encadrante :</strong> Dr. Besma Ayari<br>
+        <strong>Institution :</strong> Institut Supérieur des Sciences Infirmières de Tunis
+    </p>
 
-En Biologie Moléculaire et Cellulaire et Biotechnologies
+    <hr>
 
-(BMC- Biotech).
-
-Parcours : Régulations fonctionnelle et moléculaires
-
-animales<br>
-        <strong>Établissement :</strong>  Faculté des Sciences de Bizerte 
+    <p>
+        Le travail de recherche présenté à travers ce site porte sur
+        une <strong>analyse comparative des propriétés biologiques</strong>
+        des feuilles et des fruits de
+        <em>Celtis australis L.</em>, en fonction du stade de développement végétatif.
     </p>
 
     <p>
-        <strong>Encadrant(e) :</strong> [Nom de l’encadrant]
+        Ce site a pour objectif de proposer une présentation claire,
+        structurée et accessible des différentes étapes de l’étude,
+        incluant le contexte scientifique, la méthodologie adoptée,
+        ainsi que les résultats obtenus.
     </p>
 
-    <p>
-        L’objectif de ce site est de présenter de manière claire
-        et synthétique les résultats du travail de recherche
-        consacré à l’étude phytochimique et biologique de
-        <em>Celtis australis L.</em>
-    </p>
+    <!-- Image optionnelle -->
+    <div class="apropos-image">
+        <img src="{{ url_for('static', filename='images/feuilles_celtis.png') }}"
+             alt="Celtis australis L."
+             loading="lazy">
+        <p class="image-caption">
+            <em>Celtis australis L.</em> – Feuilles et fruits
+        </p>
+    </div>
+
 </div>
 {% endblock %}

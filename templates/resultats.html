@@ -1,60 +1,86 @@
 {% extends "base.html" %}
 
 {% block content %}
-<div class="card fade-in">
-    <h2>Résultats et discussion</h2>
 
-    <h3>1. Activité antioxydante</h3>
-    <p>
-        Les résultats obtenus montrent une activité antioxydante
-        significative pour les extraits de <em>Celtis australis L.</em>.
-        Une variation notable a été observée en fonction de l’organe
-        végétal et du stade de développement.
-    </p>
-    <p>
-        Les extraits de feuilles présentent globalement une activité
-        antioxydante plus élevée que ceux des fruits, ce qui pourrait
-        être lié à une concentration plus importante en composés
-        phénoliques.
-    </p>
+<div class="section">
 
-    <div class="placeholder">
-        📊 Graphique de l’activité antioxydante (à insérer)
-        <!-- Si tu as une image ou un graphique, place-le dans /static/images/ -->
-        <!-- Exemple : <img src="{{ url_for('static', filename='images/antioxydant.png') }}" alt="Graphique"> -->
+    <!-- INTRO -->
+    <div class="card reveal">
+        <h2>Résultats et discussion</h2>
+        <p>
+            Cette section présente les principaux résultats obtenus
+            ainsi que leur interprétation en lien avec les données
+            rapportées dans la littérature scientifique.
+        </p>
     </div>
 
-    <h3>2. Activité antimicrobienne</h3>
-    <p>
-        Les extraits testés ont montré une activité antimicrobienne
-        variable selon les microorganismes étudiés. Les extraits
-        de feuilles se sont révélés plus efficaces dans plusieurs cas.
-    </p>
+    <!-- ACTIVITÉ ANTIOXYDANTE -->
+    <div class="card reveal">
+        <h3>1. Activité antioxydante</h3>
+        <p>
+            Les résultats obtenus montrent une activité antioxydante
+            significative pour les extraits de <em>Celtis australis L.</em>.
+            Une variation notable a été observée en fonction de l’organe
+            végétal et du stade de développement.
+        </p>
+        <p>
+            Les extraits de feuilles présentent globalement une activité
+            antioxydante plus élevée que ceux des fruits, ce qui pourrait
+            être lié à une concentration plus importante en composés
+            phénoliques.
+        </p>
 
-    <div class="placeholder">
-        🧫 Résultats antimicrobiens (tableau ou figure à insérer)
-        <!-- Exemple image : <img src="{{ url_for('static', filename='images/antimicrobien.png') }}"> -->
+        <div class="image-box">
+            <img src="{{ url_for('static', filename='images/antioxydant.png') }}"
+                 alt="Activité antioxydante de Celtis australis">
+            <p class="caption">Figure 1 : Activité antioxydante des extraits</p>
+        </div>
     </div>
 
-    <h3>3. Activité anti-inflammatoire</h3>
-    <p>
-        L’évaluation de l’activité anti-inflammatoire a mis en évidence
-        un effet inhibiteur intéressant, dépendant du type d’extrait
-        et du stade végétatif.
-    </p>
+    <!-- ACTIVITÉ ANTIMICROBIENNE -->
+    <div class="card reveal">
+        <h3>2. Activité antimicrobienne</h3>
+        <p>
+            Les extraits testés ont montré une activité antimicrobienne
+            variable selon les microorganismes étudiés. Les extraits
+            de feuilles se sont révélés plus efficaces dans plusieurs cas.
+        </p>
 
-    <div class="placeholder">
-        🔬 Résultats anti-inflammatoires (figure à insérer)
-        <!-- Exemple image : <img src="{{ url_for('static', filename='images/antiinflammatoire.png') }}"> -->
+        <div class="image-box">
+            <img src="{{ url_for('static', filename='images/antimicrobien.png') }}"
+                 alt="Activité antimicrobienne de Celtis australis">
+            <p class="caption">Figure 2 :Activité antimicrobienne</p>
+        </div>
     </div>
 
-    <h3>4. Discussion générale</h3>
-    <p>
-        Les résultats obtenus sont en accord avec les données
-        rapportées dans la littérature scientifique. Les différences
-        observées entre les feuilles et les fruits peuvent être
-        expliquées par des variations dans la composition
-        phytochimique.
-    </p>
+    <!-- ACTIVITÉ ANTI-INFLAMMATOIRE -->
+    <div class="card reveal">
+        <h3>3. Activité anti-inflammatoire</h3>
+        <p>
+            L’évaluation de l’activité anti-inflammatoire a mis en évidence
+            un effet inhibiteur intéressant, dépendant du type d’extrait
+            et du stade végétatif.
+        </p>
+
+        <div class="image-box">
+            <img src="{{ url_for('static', filename='images/antiinflammatoire.png') }}"
+                 alt="Activité anti-inflammatoire de Celtis australis">
+            <p class="caption">Figure 3 : Activité anti-inflammatoire des extraits</p>
+        </div>
+    </div>
+
+    <!-- DISCUSSION -->
+    <div class="card reveal">
+        <h3>4. Discussion générale</h3>
+        <p>
+            Les résultats obtenus sont en accord avec les données
+            rapportées dans la littérature scientifique. Les différences
+            observées entre les feuilles et les fruits peuvent être
+            expliquées par des variations dans la composition
+            phytochimique.
+        </p>
+    </div>
+
 </div>
+
 {% endblock %}
